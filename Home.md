@@ -16,5 +16,15 @@ https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/
 use that file to check that you can connect to mongodb from a python script 
 <br>
 the script has a create and read command in it. 
+<br>
+instructions for ignoring the .idea files on git 
+<br>
+https://stackoverflow.com/questions/29285268/how-can-i-ignore-the-idea-folder-in-gitignore-file
+<br>
+```
+$ cd $PROJECT_DIR
+$ echo "*" >> .idea/.gitignore
+$ git add -f .idea/.gitignore && git commit -m "Ignoring all files within .idea"
+```
 
  
